@@ -13,7 +13,7 @@
   "packageRules": [
     {
       "matchUpdateTypes": ["digest"],
-      "dependencyDashboardApproval": true
+      "dependencyDashboardApproval": false
     }
   ]
 }
