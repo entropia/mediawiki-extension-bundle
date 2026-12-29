@@ -9,5 +9,11 @@
   "baseBranchPatterns": [
       "main",
       "/^REL1_.*/"
+  ],
+  "packageRules": [
+    {
+      "matchUpdateTypes": ["digest"],
+      "dependencyDashboardApproval": true
+    }
   ]
 }
