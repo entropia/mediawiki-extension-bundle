@@ -122,10 +122,6 @@
     path = skins/Vector
     url = https://gerrit.wikimedia.org/r/mediawiki/skins/Vector
     branch = REL1_47
-[submodule "vendor"]
-    path = vendor
-    url = https://gerrit.wikimedia.org/r/mediawiki/vendor
-    branch = REL1_47
 [submodule "extensions/UserMerge"]
     path = extensions/UserMerge
     url = https://github.com/wikimedia/mediawiki-extensions-UserMerge
